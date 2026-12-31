@@ -8,7 +8,7 @@ Un fondo de pantalla interactivo para tu Mac.
 - Abre el DMG y arrastra la app a Aplicaciones.
 - Se actualiza sola: cuando hay una versión nueva, te avisa.
 
-Hecho por [luvian.dev](https://www.instagram.com/luvian.dev/) · [Invítame un café](https://ko-fi.com/luviandev)
+Hecho por [luviandev](https://www.instagram.com/luviandev/) · [Invítame un café](https://ko-fi.com/luviandev)
 
 ---
 
@@ -22,6 +22,6 @@ An interactive wallpaper for your Mac.
 - Open the DMG and drag the app to Applications.
 - It updates itself: you'll get a heads-up when a new version is out.
 
-Made by [luvian.dev](https://www.instagram.com/luvian.dev/) · [Buy me a coffee](https://ko-fi.com/luviandev)
+Made by [luviandev](https://www.instagram.com/luviandev/) · [Buy me a coffee](https://ko-fi.com/luviandev)
 
 © 2026 Juan Marcelo Luvián. Todos los derechos reservados. All rights reserved.
